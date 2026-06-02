@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Junior 💙</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Georgia', serif;
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at 15% 20%, rgba(96,165,250,.75), transparent 35%),
+    radial-gradient(circle at 85% 25%, rgba(196,181,253,.70), transparent 35%),
+    radial-gradient(circle at 25% 80%, rgba(125,211,252,.65), transparent 40%),
+    radial-gradient(circle at 80% 75%, rgba(244,114,182,.35), transparent 35%),
+    radial-gradient(circle at 50% 50%, rgba(167,243,208,.45), transparent 45%),
+    linear-gradient(135deg,#f8fafc,#dbeafe,#c7d2fe,#e0e7ff);
+
+    color:#475569;
+}
+
+.contenedor{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+    text-align:center;
+}
+
+h1{
+    font-size:3.5rem;
+    color:#1e3a8a;
+    font-weight:normal;
+    margin-bottom:10px;
+}
+
+.subtitulo{
+    color:#64748b;
+    font-size:1.2rem;
+    margin-bottom:50px;
+}
+
+.flotar{
+    animation:flotar 5s ease-in-out infinite;
+}
+
+@keyframes flotar{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0px);}
+}
+
+.carta{
+    max-width:850px;
+    margin:auto;
+}
+
+.carta p{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.foto{
+    width:220px;
+    border-radius:20px;
+    border:5px solid rgba(255,255,255,.85);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.foto:hover{
+    transform:scale(1.05);
+}
+
+.final{
+    margin-top:40px;
+    font-size:1.4rem;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.cancion{
+    margin-top:45px;
+    margin-bottom:50px;
+}
+
+.cancion h3{
+    margin-bottom:12px;
+    color:#1e40af;
+}
+
+.cancion a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+.cancion a:hover{
+    text-decoration:underline;
+}
+
+.corazon{
+    position:fixed;
+    font-size:18px;
+    opacity:.12;
+    animation:subir 12s linear infinite;
+    z-index:-1;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-120px);
+    }
+}
+
+.c1{left:10%;}
+.c2{left:30%;animation-delay:2s;}
+.c3{left:50%;animation-delay:4s;}
+.c4{left:70%;animation-delay:1s;}
+.c5{left:90%;animation-delay:3s;}
+
+.firma-nine{
+    position:fixed;
+    top:15px;
+    right:15px;
+    z-index:999;
+}
+
+.firma-nine img{
+    width:90px;
+    opacity:.85;
+    transition:.3s;
+}
+
+.firma-nine img:hover{
+    transform:scale(1.08);
+}
+
+/* RESPONSIVE CELULAR */
+
+@media (max-width:768px){
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    .subtitulo{
+        font-size:1rem;
+        margin-bottom:30px;
+    }
+
+    .carta p{
+        font-size:1rem;
+        line-height:1.7;
+    }
+
+    .galeria{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .foto{
+        width:85%;
+        max-width:280px;
+    }
+
+    .final{
+        font-size:1.1rem;
+    }
+
+    .firma-nine img{
+        width:65px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="firma-nine">
+    <img src="tu-imagen.png" alt="Nine Montenegro">
+</div>
+
+<div class="corazon c1">💙</div>
+<div class="corazon c2">✨</div>
+<div class="corazon c3">💙</div>
+<div class="corazon c4">✨</div>
+<div class="corazon c5">💙</div>
+
+<div class="contenedor">
+
+<h1>Para Junior ✨</h1>
+
+<p class="subtitulo">
+Una coincidencia que quiero seguir encontrando 💙
+</p>
+
+<div class="carta">
+
+<p>
+Freud decía que las coincidencias no existen, que cuando nos topamos con alguien de casualidad es porque ya lo habíamos visto antes con el rabillo de los ojos y lo dejamos pasar.
+</p>
+
+<p>
+Sin embargo, se quedó ahí, se quedó en nuestro subconsciente y no paramos hasta conseguirlo.
+</p>
+
+<p>
+Quizás eso fue lo que sucedió contigo. Tal vez en algún momento me topé contigo sin darme cuenta.
+</p>
+
+<p>
+No sé si llamarte coincidencia, casualidad o destino, pero lo que sí sé es que quiero seguirme topando contigo.
+</p>
+
+<p>
+Gracias por cada sonrisa, cada conversación y cada momento compartido. 💙
+</p>
+
+</div>
+
+<div class="galeria">
+
+<img src="foto1.jpeg" alt="Nuestra foto" class="foto flotar">
+
+<img src="foto2.jpeg" alt="Nuestra foto" class="foto flotar">
+
+</div>
+
+<div class="final">
+💙 Lo único que sé es que quiero seguir encontrándome contigo todos los días. 💙
+</div>
+
+<div class="cancion">
+
+<h3>🎵 Nuestra canción 🎵</h3>
+
+<a href="https://www.youtube.com/watch?v=w8l33K5D5CI" target="_blank">
+Mi Refe - Beéle & Ovy On The Drums
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
